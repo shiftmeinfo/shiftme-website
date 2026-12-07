@@ -49,18 +49,18 @@ window.SHIFTME_CONFIG = {
 
   // Packages. Change a price here and it updates everywhere on the site.
   PACKAGES: [
-    { id: "f1", group: "flat",  size: 1, name: "1 bedroom flat",  price: 162.5, load: 3,
+    { id: "f1", group: "flat",  size: 1, name: "1 bedroom flat",  price: 163, load: 3,
       items: ["Bed and mattress", "Wardrobe", "Chest of drawers", "2 bedside tables", "Bookcase", "Coffee table", "TV and stand", "2 seater sofa", "2 dining chairs", "Up to 5 large and 5 medium boxes", "1 suitcase"] },
-    { id: "f2", group: "flat",  size: 2, name: "2 bedroom flat",  price: 237.5, load: 5,
+    { id: "f2", group: "flat",  size: 2, name: "2 bedroom flat",  price: 238, load: 5,
       items: ["Double bed and king bed with mattresses", "Double wardrobe and 2 wardrobes", "Chest of drawers", "3 bedside tables", "Microwave", "Fridge freezer", "4 seater dining table and 4 chairs", "Bookcase", "Coffee table", "TV and stand", "3 seater sofa", "Up to 15 large and 10 medium boxes", "2 suitcases"] },
     { id: "f3", group: "flat",  size: 3, name: "3 bedroom flat",  price: 325, load: 7,
       items: ["3 double beds with mattresses", "4 bedside tables", "Chest of drawers", "2 double wardrobes", "Microwave", "Fridge freezer", "6 seater dining table and 6 chairs", "Coffee table", "TV and stand", "3 seater sofa", "Up to 25 large and 10 medium boxes", "3 suitcases"] },
 
-    { id: "h1", group: "house", size: 1, name: "1 bedroom house", price: 187.5, load: 4,
+    { id: "h1", group: "house", size: 1, name: "1 bedroom house", price: 188, load: 4,
       items: ["Bed and mattress", "Wardrobe", "Chest of drawers", "2 bedside tables", "Bookcase", "Coffee table", "Kitchen table and 2 chairs", "Washing machine", "TV and stand", "2 seater sofa", "Armchair", "Up to 8 large and 5 medium boxes", "1 suitcase"] },
-    { id: "h2", group: "house", size: 2, name: "2 bedroom house", price: 262.5, load: 6,
+    { id: "h2", group: "house", size: 2, name: "2 bedroom house", price: 263, load: 6,
       items: ["Double bed and single bed with mattresses", "2 wardrobes", "Chest of drawers", "3 bedside tables", "Kitchen table and 4 chairs", "Washing machine", "Fridge freezer", "Microwave", "Bookcase", "Coffee table", "TV and stand", "3 seater sofa", "Armchair", "Up to 18 large and 10 medium boxes", "2 suitcases"] },
-    { id: "h3", group: "house", size: 3, name: "3 bedroom house", price: 362.5, load: 8,
+    { id: "h3", group: "house", size: 3, name: "3 bedroom house", price: 363, load: 8,
       items: ["3 double beds with mattresses", "4 bedside tables", "2 double wardrobes", "Chest of drawers", "Kitchen table and 6 chairs", "Washing machine", "Fridge freezer", "Microwave", "Coffee table", "TV and stand", "3 seater sofa", "Armchair", "Up to 28 large and 10 medium boxes", "3 suitcases"] },
     { id: "h4", group: "house", size: 4, name: "4 bedroom house", price: 475, load: 10,
       items: ["King size bed and 3 double beds with mattresses", "5 bedside tables", "2 double wardrobes and 2 wardrobes", "Chest of drawers", "Kitchen table and 6 chairs", "Washing machine", "Fridge freezer", "Microwave", "Coffee table", "TV and stand", "3 seater sofa", "Armchair", "Up to 35 large and 15 medium boxes", "4 suitcases"] },
